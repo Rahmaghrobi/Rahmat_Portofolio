@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+<title id="title">Rahmat Maghrobi Alwafi</title><desc id="desc">Initials RM on a technical grid background</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#0b1220"/></linearGradient><radialGradient id="glow" cx="70%" cy="30%" r="80%"><stop stop-color="#60a5fa" stop-opacity=".55"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/></radialGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#93c5fd" stroke-opacity=".12"/></pattern></defs>
+<rect width="320" height="320" rx="160" fill="url(#g)"/><rect width="320" height="320" rx="160" fill="url(#glow)"/><rect width="320" height="320" rx="160" fill="url(#grid)"/>
+<circle cx="160" cy="160" r="130" fill="none" stroke="#60a5fa" stroke-opacity=".4" stroke-width="2"/><circle cx="160" cy="160" r="112" fill="#0b1020" fill-opacity=".72" stroke="#93c5fd" stroke-opacity=".22"/>
+<text x="160" y="187" text-anchor="middle" font-family="Arial, sans-serif" font-size="84" font-weight="800" letter-spacing="-7" fill="#f8fafc">RM</text>
+<circle cx="244" cy="245" r="28" fill="#2563eb" stroke="#bfdbfe" stroke-width="4"/><path d="M232 248h24M238 239h12M237 257h14" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+</svg>
