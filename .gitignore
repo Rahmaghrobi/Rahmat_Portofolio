@@ -8,3 +8,7 @@ Thumbs.db
 
 # Local server or temporary files
 *.log
+
+# Local source photo used by scripts/prepare_profile.py
+profile-input/*
+!profile-input/README.txt
