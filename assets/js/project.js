@@ -126,19 +126,6 @@
           </header>
         </section>`).join('');
 
-  const documentHtml = project.documents?.length ? `
-    <div class="sidebar-card reveal">
-      <h3>Project resources</h3>
-      <ul class="source-list">
-        ${project.documents.map((source) => {
-          const attributes = source.download
-            ? ' download'
-            : ' target="_blank" rel="noopener noreferrer"';
-          return `<li><a href="${escapeHtml(source.href)}"${attributes}><span>${escapeHtml(source.label)}</span><span class="source-type">${escapeHtml(source.type)}</span></a></li>`;
-        }).join('')}
-      </ul>
-    </div>` : '';
-
   const index = projects.indexOf(project);
   const next = projects[(index + 1) % projects.length];
 

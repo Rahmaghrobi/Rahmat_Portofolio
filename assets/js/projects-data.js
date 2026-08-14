@@ -580,15 +580,6 @@ window.PORTFOLIO_PROJECTS = [
         "layout": "text",
         "images": []
       }
-    ],
-    "featured": false,
-    "documents": [
-      {
-        "label": "Shrimp Dataset Studio source package",
-        "type": "ZIP",
-        "href": "assets/documents/Shrimp_Dataset_Studio_GitHub_Ready_v3.zip",
-        "download": true
-      }
     ]
   },
   {
