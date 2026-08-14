@@ -33,7 +33,6 @@ def check_required_files() -> None:
         "assets/js/main.js",
         "assets/js/home.js",
         "assets/js/project.js",
-        "assets/images/profile-photo.webp",
         "assets/images/profile-placeholder.webp",
         "assets/icons/projects/vision.svg",
         "assets/icons/projects/hemocytometer.svg",
@@ -42,12 +41,6 @@ def check_required_files() -> None:
         "assets/icons/projects/rgb.svg",
         "assets/icons/projects/shrimp.svg",
         "assets/icons/projects/find.svg",
-        "assets/images/research/thesis-system-architecture.webp",
-        "assets/images/research/thesis-prototype-design.webp",
-        "assets/images/research/thesis-cell-annotation.webp",
-        "assets/images/research/bachelor-system-diagram.webp",
-        "assets/images/research/bachelor-acquisition-methods.webp",
-        "assets/images/research/bachelor-gui.webp",
         "assets/images/portfolio/master-system-design.webp",
         "assets/images/portfolio/master-prototype-assembly.webp",
         "assets/images/portfolio/master-dgs-prototype.webp",
@@ -58,7 +51,7 @@ def check_required_files() -> None:
         "assets/images/portfolio/bachelor-polychromatic-optical-path.webp",
         "assets/images/portfolio/bachelor-monochromatic-optical-path.webp",
         "assets/images/portfolio/bachelor-polychromatic-prototype.webp",
-        "assets/images/portfolio/   ",
+        "assets/images/portfolio/bachelor-monochromatic-prototype.webp",
         "assets/images/portfolio/bachelor-classification-comparison.webp",
         "assets/images/portfolio/bachelor-regression-calibration.webp",
         "assets/images/portfolio/rgb-reconstruction-overview.webp",
@@ -84,7 +77,16 @@ def check_required_files() -> None:
         "assets/documents/Infoglobal_Altitude_Measurement_Presentation.pptx",
         "assets/documents/Infoglobal_Altitude_Airspeed_KiCad_Source.rar",
         "assets/documents/CV_Rahmat_Maghrobi_Alwafi.pdf",
-        "assets/documents/Master_Thesis_Rahmat_Maghrobi_Alwafi.docx",
+        "assets/documents/semiconductor/Introduction_to_Semiconductor_Packaging.pdf",
+        "assets/documents/semiconductor/Semiconductor_Packaging_Manufacturing.pdf",
+        "assets/documents/semiconductor/Advanced_Semiconductor_Packaging.pdf",
+        "assets/documents/semiconductor/Fundamentals_of_Semiconductor_Characterization.pdf",
+        "assets/documents/semiconductor/Electrical_Characterization_Diodes.pdf",
+        "assets/documents/semiconductor/Electrical_Characterization_MOSFETs.pdf",
+        "assets/documents/semiconductor/Electrical_Properties_and_Semiconductors.pdf",
+        "assets/documents/semiconductor/Electron_and_Ion_Beam_Characterization.pdf",
+        "assets/documents/semiconductor/Optical_and_X-Ray_Characterization.pdf",
+        "assets/documents/Shrimp_Dataset_Studio_GitHub_Ready_v3.zip",
         "assets/documents/Bachelor_Final_Project_Rahmat_Maghrobi_Alwafi.pdf",
         ".github/workflows/pages.yml",
         ".nojekyll",
@@ -194,6 +196,10 @@ def check_content_contract() -> None:
         fail("Homepage analytical selection is incomplete")
     if "SMAN 2 Surabaya" not in index or "Aug 2018 – Jul 2020" not in index:
         fail("SMAN 2 Surabaya education entry is missing")
+    if "credential-disclosure" not in index or "9 verified PDFs" not in index:
+        fail("Semiconductor certificate disclosure is missing")
+    if "Shrimp Dataset Studio source package" not in project_data or "leakage-safe" not in project_data:
+        fail("Expanded Shrimp Dataset Studio case study is missing")
     if "https://github.com/Rahmaghrobi/Anidect" not in (ROOT / "assets/js/projects-data.js").read_text(encoding="utf-8"):
         fail("Animal Card Detection repository link is missing")
     if "infoglobal-drone-altitude-pcb" not in project_data or "infoglobal-pcb-assembled.webp" not in project_data:

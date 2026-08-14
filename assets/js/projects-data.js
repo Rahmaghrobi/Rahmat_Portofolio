@@ -580,7 +580,8 @@ window.PORTFOLIO_PROJECTS = [
         "layout": "text",
         "images": []
       }
-    ]
+    ],
+    "featured": false,
   },
   {
     "slug": "animal-card-detection",
